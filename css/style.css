@@ -1,0 +1,10 @@
+.question{
+  padding: 10px 20px;
+background-color: teal;
+cursor: pointer;
+}
+.answer{
+  padding: 10px 20px;
+  display: none;
+background-color: aquamarine;
+}
